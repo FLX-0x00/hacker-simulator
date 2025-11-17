@@ -1,0 +1,7 @@
+Metadata-Version: 2.4
+Name: hacker-simulator
+Version: 0.1.0
+Summary: A simulator for common penetration testing tools for video shoots.
+Author-email: Gemini <gemini@google.com>
+Requires-Python: >=3.8
+Requires-Dist: rich>=13.0.0

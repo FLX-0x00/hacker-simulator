@@ -1,0 +1,12 @@
+[project]
+name = "hacker-simulator"
+version = "0.1.0"
+description = "A simulator for common penetration testing tools for video shoots."
+authors = [{name = "Gemini", email = "gemini@google.com"}]
+requires-python = ">=3.8"
+dependencies = [
+    "rich>=13.0.0",
+]
+
+[project.scripts]
+hacker-simulator = "hacker_simulator.main:run"
